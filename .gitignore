@@ -1,0 +1,30 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Databases
+chroma_db/
+*.db
+*.sqlite3
+
+# Lưu ý: 
+# Không ignore các file kết quả như *.csv, *.png, *.json vì đó là Deliverables để nộp bài.
+*.pdf 

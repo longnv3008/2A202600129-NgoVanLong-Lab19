@@ -1,0 +1,345 @@
+﻿ID,Type,Question,Flat Answer,Flat Score,Graph Answer,Graph Score,Delta,Expected Key
+1,multi-hop,CEO của công ty mua lại DeepMind cũng đã đầu tư vào Anthropic không?,"Có, CEO của Google, Sundar Pichai, đã đầu tư vào Anthropic thông qua khoản đầu tư của Google 300 triệu đô la vào công ty này.",5,"Để trả lời câu hỏi ""CEO của công ty mua lại DeepMind cũng đã đầu tư vào Anthropic không?"", chúng ta sẽ thực hiện các bước suy luận như sau:
+
+1. **Xác định công ty mua lại DeepMind**: 
+   - Theo graph triples, chúng ta thấy rằng (DeepMind) --[ACQUIRED_BY]--> (Google). Điều này có nghĩa là Google là công ty đã mua lại DeepMind.
+
+2. **Tìm CEO của Google**:
+   - Trong graph triples không có thông tin trực tiếp về CEO của Google. Tuy nhiên, từ tài liệu bổ sung, chúng ta biết rằng Sundar Pichai là CEO của Google.
+
+3. **Xác định xem Google có đầu tư vào Anthropic không**:
+   - Theo graph triples, chúng ta thấy rằng (Google) --[INVESTED_IN]--> (Anthropic). Điều này có nghĩa là Google đã đầu tư vào Anthropic.
+
+4. **Kết luận về việc CEO của Google có đầu tư vào Anthropic không**:
+   - Vì Google đã đầu tư vào Anthropic, và Sundar Pichai là CEO của Google, chúng ta có thể kết luận rằng CEO của công ty mua lại DeepMind (Google) đã đầu tư vào Anthropic.
+
+**Kết luận**: Có, CEO của công ty mua lại DeepMind (Google) cũng đã đầu tư vào Anthropic.",5,0,Google/Sundar Pichai mua DeepMind và đầu tư 300 triệu vào Anthropic.
+2,multi-hop,Framework AI nào được phát triển bởi công ty sở hữu Instagram?,"Framework AI được phát triển bởi công ty sở hữu Instagram là PyTorch, được phát triển bởi Meta (Facebook) AI Research.",4,"Để trả lời câu hỏi ""Framework AI nào được phát triển bởi công ty sở hữu Instagram?"", chúng ta sẽ thực hiện các bước suy luận dựa trên các graph triples đã cho.
+
+1. **Xác định công ty sở hữu Instagram**:
+   - Theo graph triples, chúng ta thấy rằng:
+     - (Instagram) --[ACQUIRED_BY]--> (2012)
+     - (Meta Platforms) --[ACQUIRED_BY]--> (Instagram)
+   - Điều này cho thấy rằng Instagram được sở hữu bởi Meta Platforms.
+
+2. **Xác định các sản phẩm hoặc công nghệ được phát triển bởi Meta Platforms**:
+   - Từ graph triples, chúng ta có các mối quan hệ sau:
+     - (Meta Platforms) --[DEVELOPED_BY]--> (LLaMA)
+     - (Meta Platforms) --[DEVELOPED_BY]--> (LLaMA 2)
+     - (Meta Platforms) --[DEVELOPED_BY]--> (PyTorch)
+     - (Meta Platforms) --[DEVELOPED_BY]--> (Horizon Worlds)
+     - (Meta Platforms) --[DEVELOPED_BY]--> (React Native)
+   - Trong số các công nghệ này, LLaMA và LLaMA 2 là các framework AI.
+
+3. **Kết luận**:
+   - Công ty sở hữu Instagram (Meta Platforms) đã phát triển các framework AI là LLaMA và LLaMA 2.
+
+Vậy, câu trả lời cho câu hỏi là: **LLaMA và LLaMA 2**.",5,1,PyTorch và LLaMA – Meta sở hữu Instagram.
+3,multi-hop,Người đồng sáng lập DeepMind nào sau đó trở thành CEO bộ phận AI tại Microsoft?,Người đồng sáng lập DeepMind nào sau đó trở thành CEO bộ phận AI tại Microsoft là Mustafa Suleyman.,5,"Để trả lời câu hỏi ""Người đồng sáng lập DeepMind nào sau đó trở thành CEO bộ phận AI tại Microsoft?"", chúng ta sẽ thực hiện các bước suy luận như sau:
+
+1. **Xác định các đồng sáng lập của DeepMind**: 
+   - Theo các graph triples, DeepMind được đồng sáng lập bởi:
+     - Demis Hassabis
+     - Shane Legg
+     - Mustafa Suleyman
+
+2. **Tìm hiểu về Mustafa Suleyman**:
+   - Theo graph triples, có thông tin rằng Mustafa Suleyman đã ""LEFT"" (rời) DeepMind và sau đó ""WORKS_AT"" (làm việc tại) Microsoft AI.
+   - Ngoài ra, tài liệu bổ sung cũng xác nhận rằng Mustafa Suleyman đã rời DeepMind vào năm 2022 và sau đó gia nhập Microsoft làm CEO của Microsoft AI vào năm 2024.
+
+3. **Kết luận**:
+   - Dựa trên thông tin từ graph triples và tài liệu bổ sung, người đồng sáng lập DeepMind đã trở thành CEO bộ phận AI tại Microsoft là **Mustafa Suleyman**.
+
+Vậy câu trả lời là: **Mustafa Suleyman**.",5,0,Mustafa Suleyman – CEO Microsoft AI năm 2024.
+4,multi-hop,Công ty đầu tư vào OpenAI cũng mua lại GitHub với giá bao nhiêu?,"Công ty đầu tư vào OpenAI là Microsoft, và họ đã mua lại GitHub với giá 7.5 tỷ đô la.",5,"Để trả lời câu hỏi ""Công ty đầu tư vào OpenAI cũng mua lại GitHub với giá bao nhiêu?"", chúng ta sẽ thực hiện các bước suy luận dựa trên các graph triples đã cho.
+
+1. **Xác định công ty đầu tư vào OpenAI**:
+   - Từ graph triples, chúng ta thấy rằng:
+     - (Microsoft) --[INVESTED_IN]--> (OpenAI)
+   - Vậy công ty đầu tư vào OpenAI là Microsoft.
+
+2. **Xác định giá mua lại GitHub của Microsoft**:
+   - Từ graph triples, chúng ta có thông tin:
+     - (Microsoft) --[ACQUIRED_BY]--> (GitHub)
+     - (Microsoft) --[ACQUIRED_BY]--> (7.5 tỷ đô la)
+   - Tuy nhiên, không có thông tin cụ thể về giá mua lại GitHub trong graph triples. Nhưng chúng ta có thông tin rằng Microsoft đã mua lại GitHub với giá 7.5 tỷ đô la.
+
+3. **Kết luận**:
+   - Công ty đầu tư vào OpenAI (Microsoft) đã mua lại GitHub với giá 7.5 tỷ đô la.
+
+Vậy câu trả lời là: **7.5 tỷ đô la**.",5,0,"Microsoft đầu tư vào OpenAI, mua GitHub $7.5 tỷ."
+5,multi-hop,GPU của công ty nào được OpenAI dùng để huấn luyện GPT-4 và CEO là ai?,OpenAI sử dụng GPU H100 của NVIDIA để huấn luyện GPT-4. CEO của NVIDIA là Jensen Huang.,5,"Để trả lời câu hỏi về GPU của công ty nào được OpenAI sử dụng để huấn luyện GPT-4 và CEO của công ty đó là ai, chúng ta sẽ thực hiện các bước suy luận như sau:
+
+1. **Xác định GPU được OpenAI sử dụng để huấn luyện GPT-4:**
+   - Từ graph triples, chúng ta thấy rằng:
+     - `(OpenAI) --[USES]--> (NVIDIA H100 GPU)`
+   - Điều này cho thấy OpenAI sử dụng GPU H100 của NVIDIA để huấn luyện GPT-4.
+
+2. **Xác định công ty phát triển GPU H100:**
+   - Từ thông tin trên, chúng ta biết rằng GPU H100 thuộc về công ty NVIDIA.
+
+3. **Tìm CEO của NVIDIA:**
+   - Từ tài liệu bổ sung, chúng ta biết rằng:
+     - CEO hiện tại của NVIDIA là Jensen Huang.
+
+Tóm lại, GPU của công ty NVIDIA được OpenAI sử dụng để huấn luyện GPT-4, và CEO của NVIDIA là Jensen Huang. 
+
+**Trả lời:** GPU của công ty NVIDIA được OpenAI dùng để huấn luyện GPT-4 và CEO là Jensen Huang.",5,0,NVIDIA H100 GPU; CEO Jensen Huang.
+6,multi-hop,"Mô hình AI của Google vượt GPT-4 trong MMLU là gì, ai lãnh đạo phát triển?","Mô hình AI của Google vượt GPT-4 trong MMLU là Gemini Ultra, và phát triển dưới sự lãnh đạo của Demis Hassabis.",5,"Mô hình AI của Google vượt GPT-4 trong MMLU là **Gemini**. 
+
+Để xác định ai lãnh đạo phát triển Gemini, chúng ta có thể xem xét các thông tin trong graph triples. 
+
+1. **Gemini** được phát triển bởi **Google DeepMind** (theo triple: (Gemini) --[DEVELOPED_BY]--> (Google DeepMind)).
+2. **DeepMind** là một công ty con của Google, được Google mua lại vào năm 2014 (theo triple: (DeepMind) --[ACQUIRED_BY]--> (Google)).
+3. Trong tài liệu bổ sung, không có thông tin cụ thể về người lãnh đạo phát triển Gemini, nhưng chúng ta biết rằng DeepMind có một đội ngũ nghiên cứu mạnh mẽ.
+
+Tuy nhiên, không có thông tin cụ thể về ai là người lãnh đạo phát triển Gemini trong graph triples hoặc tài liệu bổ sung. Do đó, chúng ta không thể xác định một cá nhân cụ thể từ thông tin hiện có.
+
+Tóm lại, mô hình AI của Google vượt GPT-4 trong MMLU là **Gemini**, nhưng thông tin về người lãnh đạo phát triển không được cung cấp rõ ràng trong dữ liệu.",3,-2,Gemini Ultra; Demis Hassabis.
+7,multi-hop,"Sau khi rời OpenAI, Elon Musk phân phối AI của mình qua nền tảng nào?","Sau khi rời OpenAI, Elon Musk phân phối AI của mình qua nền tảng X (trước đây là Twitter) thông qua Grok AI assistant.",5,"Để trả lời câu hỏi ""Sau khi rời OpenAI, Elon Musk phân phối AI của mình qua nền tảng nào?"", chúng ta sẽ phân tích các thông tin có trong graph triples và tài liệu bổ sung.
+
+1. **Xác định mối quan hệ của Elon Musk với OpenAI**:
+   - Theo graph triples, Elon Musk là một trong những người sáng lập OpenAI: 
+     - `(OpenAI) --[FOUNDED_BY]--> (Elon Musk)`
+
+2. **Tìm hiểu về các hoạt động của Elon Musk sau khi rời OpenAI**:
+   - Trong graph triples, có thông tin rằng Elon Musk đã thành lập một công ty mới có tên là xAI:
+     - `(Elon Musk) --[FOUNDED_BY]--> (xAI)`
+
+3. **Xác định sản phẩm AI của xAI**:
+   - Graph triples cho biết rằng xAI phát triển một sản phẩm có tên là Grok AI assistant:
+     - `(xAI) --[DEVELOPED_BY]--> (Grok AI assistant)`
+
+4. **Kết luận**:
+   - Từ các thông tin trên, chúng ta có thể suy luận rằng sau khi rời OpenAI, Elon Musk phân phối AI của mình qua nền tảng xAI, cụ thể là thông qua Grok AI assistant.
+
+**Trả lời**: Sau khi rời OpenAI, Elon Musk phân phối AI của mình qua nền tảng xAI, cụ thể là Grok AI assistant.",5,0,xAI/Grok qua X (Twitter).
+8,multi-hop,Giải pháp code AI nào của Microsoft cạnh tranh trực tiếp với sản phẩm AI của Amazon?,Giải pháp code AI của Microsoft cạnh tranh trực tiếp với sản phẩm AI của Amazon là GitHub Copilot.,5,"Để xác định giải pháp code AI của Microsoft cạnh tranh trực tiếp với sản phẩm AI của Amazon, chúng ta cần phân tích các thông tin từ graph triples và tài liệu bổ sung.
+
+### Bước 1: Xác định sản phẩm AI của Amazon
+Từ graph triples, chúng ta thấy rằng Amazon có liên quan đến sản phẩm AI là **Claude**, được tích hợp vào **Bedrock**. 
+
+- **Amazon** --[USES]--> **Claude**
+- **Amazon** --[PART_OF]--> **Bedrock**
+
+### Bước 2: Xác định sản phẩm AI của Microsoft
+Từ graph triples, không có thông tin trực tiếp về sản phẩm AI cụ thể của Microsoft. Tuy nhiên, tài liệu bổ sung cho biết rằng Mustafa Suleyman gia nhập Microsoft và trở thành CEO của Microsoft AI vào năm 2024. Điều này cho thấy Microsoft có một bộ phận hoặc sản phẩm liên quan đến AI.
+
+### Bước 3: Tìm kiếm sản phẩm AI của Microsoft
+Dựa vào thông tin từ graph triples, chúng ta thấy rằng Microsoft đã đầu tư vào OpenAI, một công ty nổi tiếng trong lĩnh vực AI. OpenAI phát triển các mô hình AI như GPT, có thể được coi là sản phẩm AI cạnh tranh với Claude của Amazon.
+
+- **Microsoft** --[INVESTED_IN]--> **OpenAI**
+- **Microsoft** --[PART_OF]--> **Azure OpenAI Service**
+
+### Bước 4: So sánh và kết luận
+Sản phẩm AI của Microsoft thông qua OpenAI, đặc biệt là các mô hình như GPT, có thể được xem là đối thủ cạnh tranh trực tiếp với sản phẩm AI của Amazon là Claude. Cả hai đều cung cấp các giải pháp AI cho các ứng dụng khác nhau.
+
+### Kết luận
+Giải pháp code AI của Microsoft cạnh tranh trực tiếp với sản phẩm AI của Amazon là **Azure OpenAI Service**, sử dụng công nghệ từ **OpenAI**.",3,-2,GitHub Copilot vs Amazon CodeWhisperer/Q Developer.
+9,multi-hop,Người đoạt giải Turing Award làm tại Meta là ai và liên quan đến framework nào?,"Người đoạt giải Turing Award làm tại Meta là Yann LeCun, và ông liên quan đến framework PyTorch.",5,"Để trả lời câu hỏi ""Người đoạt giải Turing Award làm tại Meta là ai và liên quan đến framework nào?"", chúng ta sẽ thực hiện các bước suy luận dựa trên các graph triples đã cho.
+
+### Bước 1: Xác định người đoạt giải Turing Award
+Từ graph triples, chúng ta có thông tin:
+- (Yann LeCun) --[AWARDED]--> (Turing Award)
+
+Điều này cho thấy Yann LeCun là người đoạt giải Turing Award.
+
+### Bước 2: Xác định nơi làm việc của Yann LeCun
+Tiếp theo, chúng ta xem xét thông tin về nơi làm việc của Yann LeCun:
+- (Yann LeCun) --[WORKS_AT]--> (Meta Platforms)
+
+Điều này cho thấy Yann LeCun làm việc tại Meta Platforms.
+
+### Bước 3: Xác định các framework liên quan đến Meta
+Chúng ta cần tìm các framework mà Meta phát triển. Từ graph triples, chúng ta có các thông tin sau:
+- (Meta Platforms) --[DEVELOPED_BY]--> (LLaMA)
+- (Meta Platforms) --[DEVELOPED_BY]--> (LLaMA 2)
+- (Meta Platforms) --[DEVELOPED_BY]--> (PyTorch)
+- (Meta Platforms) --[DEVELOPED_BY]--> (Horizon Worlds)
+- (Meta Platforms) --[DEVELOPED_BY]--> (React Native)
+
+Trong số các framework này, PyTorch là một framework AI nổi bật và được sử dụng rộng rãi.
+
+### Bước 4: Kết luận
+Từ các thông tin đã thu thập được, chúng ta có thể kết luận rằng:
+- Người đoạt giải Turing Award làm tại Meta là **Yann LeCun**.
+- Framework liên quan đến Meta mà Yann LeCun có thể liên quan đến là **PyTorch**.
+
+### Trả lời cuối cùng:
+Người đoạt giải Turing Award làm tại Meta là **Yann LeCun** và liên quan đến framework **PyTorch**.",5,0,Yann LeCun – PyTorch.
+10,multi-hop,Thư viện Hugging Face tích hợp vào cloud của công ty đầu tư 4 tỷ vào Anthropic?,Thông tin không có trong tài liệu.,3,"Để trả lời câu hỏi ""Thư viện Hugging Face tích hợp vào cloud của công ty đầu tư 4 tỷ vào Anthropic?"", chúng ta sẽ thực hiện các bước suy luận dựa trên các graph triples đã cho.
+
+### Bước 1: Xác định công ty đầu tư 4 tỷ vào Anthropic
+Theo graph triples, chúng ta thấy rằng:
+- (Amazon) --[INVESTED_IN]--> (Anthropic) với số tiền 4 tỷ đô la.
+
+### Bước 2: Xác định cloud của Amazon
+Từ tài liệu bổ sung, chúng ta biết rằng Amazon Web Services (AWS) là dịch vụ cloud của Amazon. AWS cung cấp nhiều dịch vụ, bao gồm SageMaker, mà Hugging Face sử dụng.
+
+### Bước 3: Kiểm tra mối quan hệ giữa Hugging Face và AWS
+Theo graph triples, chúng ta thấy rằng:
+- (Hugging Face) --[PARTNERED_WITH]--> (AWS)
+- (Hugging Face) --[USES]--> (SageMaker)
+
+### Kết luận
+Hugging Face đã tích hợp vào cloud của Amazon thông qua AWS, mà Amazon đã đầu tư 4 tỷ đô la vào Anthropic. Do đó, câu trả lời cho câu hỏi là:
+
+**Có, thư viện Hugging Face tích hợp vào cloud của Amazon, công ty đã đầu tư 4 tỷ vào Anthropic.**",5,2,Hugging Face → AWS SageMaker; Amazon đầu tư 4 tỷ vào Anthropic.
+11,multi-hop,"Công ty sở hữu DeepMind và đầu tư vào Anthropic, CEO là ai?",Công ty sở hữu DeepMind là Google. Google đã đầu tư vào Anthropic. CEO của Microsoft AI là Mustafa Suleyman.,2,"Để trả lời câu hỏi ""Công ty sở hữu DeepMind và đầu tư vào Anthropic, CEO là ai?"", chúng ta sẽ thực hiện các bước suy luận như sau:
+
+1. **Xác định công ty sở hữu DeepMind**:
+   - Từ graph triples, chúng ta thấy rằng:
+     - (DeepMind) --[ACQUIRED_BY]--> (Google)
+   - Điều này có nghĩa là Google là công ty sở hữu DeepMind.
+
+2. **Xác định công ty đầu tư vào Anthropic**:
+   - Từ graph triples, chúng ta thấy rằng:
+     - (Google) --[INVESTED_IN]--> (Anthropic)
+   - Điều này có nghĩa là Google cũng là công ty đầu tư vào Anthropic.
+
+3. **Tìm CEO của Google**:
+   - Trong graph triples không có thông tin trực tiếp về CEO của Google. Tuy nhiên, từ tài liệu bổ sung, chúng ta biết rằng Sundar Pichai là CEO của Google.
+
+Tóm lại, công ty sở hữu DeepMind và đầu tư vào Anthropic là Google, và CEO của Google là **Sundar Pichai**.",5,3,Google/Alphabet; Sundar Pichai.
+12,multi-hop,Framework AI được Meta phát triển đang được Anthropic dùng để huấn luyện Claude?,Framework AI được Meta phát triển mà Anthropic sử dụng để huấn luyện Claude là PyTorch.,5,"Để trả lời câu hỏi ""Framework AI được Meta phát triển đang được Anthropic dùng để huấn luyện Claude?"", chúng ta sẽ phân tích các thông tin từ graph triples.
+
+1. **Xác định các framework AI được Meta phát triển**:
+   - Theo graph triples, Meta đã phát triển các framework sau:
+     - LLaMA
+     - LLaMA 2
+     - PyTorch
+     - Horizon Worlds
+     - React Native
+
+2. **Xác định framework nào được Anthropic sử dụng**:
+   - Theo graph triples, Anthropic đã sử dụng:
+     - Claude
+     - Claude 3 Opus
+     - Sonnet
+     - Haiku
+     - Constitutional AI technique
+     - Claude (được nhắc đến một lần nữa)
+
+   Trong số các framework được phát triển bởi Meta, chúng ta thấy rằng **PyTorch** được đề cập là framework mà Anthropic sử dụng.
+
+3. **Kết luận**:
+   - PyTorch là framework AI được Meta phát triển và đang được Anthropic sử dụng để huấn luyện Claude.
+
+Vậy câu trả lời cho câu hỏi là: **PyTorch**.",5,0,PyTorch.
+13,single-hop,OpenAI được thành lập năm nào?,OpenAI được thành lập năm 2015.,5,"Để trả lời câu hỏi ""OpenAI được thành lập năm nào?"", chúng ta sẽ xem xét các graph triples đã cho.
+
+1. **Tìm kiếm thông tin về năm thành lập của OpenAI**: 
+   - Trong các graph triples, có một triple liên quan đến OpenAI: 
+     - (OpenAI) --[FOUNDED_IN]--> (2015)
+
+2. **Kết luận**: 
+   - Từ triple này, chúng ta có thể thấy rằng OpenAI được thành lập vào năm 2015.
+
+Vậy, câu trả lời là: **OpenAI được thành lập năm 2015.**",5,0,2015.
+14,single-hop,Microsoft mua lại GitHub với giá bao nhiêu?,Microsoft mua lại GitHub với giá 7.5 tỷ đô la.,5,"Để trả lời câu hỏi ""Microsoft mua lại GitHub với giá bao nhiêu?"", chúng ta sẽ xem xét các graph triples liên quan đến Microsoft và GitHub.
+
+1. **Tìm thông tin về việc mua lại GitHub**: 
+   - Trong graph triples, có một quan hệ: 
+     - (Microsoft) --[ACQUIRED_BY]--> (GitHub) với giá (7.5 tỷ đô la).
+
+2. **Xác nhận giá trị**: 
+   - Giá trị của việc mua lại GitHub được ghi rõ là 7.5 tỷ đô la.
+
+Vì vậy, câu trả lời cho câu hỏi là:
+
+**Microsoft mua lại GitHub với giá 7.5 tỷ đô la.**",5,0,7.5 tỷ đô la (2018).
+15,single-hop,CEO hiện tại của Apple là ai?,CEO hiện tại của Apple là Tim Cook.,5,"Để trả lời câu hỏi ""CEO hiện tại của Apple là ai?"", chúng ta sẽ sử dụng thông tin từ các graph triples đã cho.
+
+1. **Xác định thông tin về CEO của Apple**: Trong graph triples, có một quan hệ rõ ràng:
+   - (Tim Cook) --[CEO_OF]--> (Apple)
+
+2. **Kết luận**: Từ quan hệ này, chúng ta có thể suy luận rằng Tim Cook là CEO của Apple.
+
+Vậy, CEO hiện tại của Apple là **Tim Cook**.",5,0,Tim Cook.
+16,single-hop,DeepMind được thành lập bởi ai?,"DeepMind được thành lập bởi Demis Hassabis, Shane Legg và Mustafa Suleyman.",5,"DeepMind được thành lập bởi ba người: Demis Hassabis, Shane Legg và Mustafa Suleyman. 
+
+Dựa vào các graph triples, ta có thể thấy các mối quan hệ sau:
+
+1. **(DeepMind) --[FOUNDED_BY]--> (Demis Hassabis)**
+2. **(DeepMind) --[FOUNDED_BY]--> (Shane Legg)**
+3. **(DeepMind) --[FOUNDED_BY]--> (Mustafa Suleyman)**
+
+Từ các mối quan hệ này, ta có thể kết luận rằng DeepMind được thành lập bởi Demis Hassabis, Shane Legg và Mustafa Suleyman.",5,0,"Demis Hassabis, Shane Legg, Mustafa Suleyman."
+17,single-hop,Anthropic phát triển AI assistant nào?,Anthropic phát triển AI assistant có tên là Claude.,5,"Để trả lời câu hỏi ""Anthropic phát triển AI assistant nào?"", chúng ta sẽ xem xét các quan hệ trong graph triples liên quan đến Anthropic và các sản phẩm của nó.
+
+1. **Xác định các sản phẩm phát triển bởi Anthropic**: 
+   - Theo graph triples, chúng ta có các quan hệ sau:
+     - (Anthropic) --[DEVELOPED_BY]--> (Claude AI assistant)
+     - (Anthropic) --[DEVELOPED_BY]--> (Claude 3 Opus)
+     - (Anthropic) --[DEVELOPED_BY]--> (Sonnet)
+     - (Anthropic) --[DEVELOPED_BY]--> (Haiku)
+     - (Anthropic) --[DEVELOPED_BY]--> (Constitutional AI technique)
+
+2. **Tìm kiếm AI assistant cụ thể**:
+   - Trong danh sách các sản phẩm phát triển bởi Anthropic, ""Claude AI assistant"" là một trong những sản phẩm được nêu rõ ràng là một AI assistant.
+
+3. **Kết luận**:
+   - Dựa vào thông tin trên, chúng ta có thể kết luận rằng Anthropic phát triển AI assistant có tên là **Claude AI assistant**.
+
+Vậy câu trả lời cho câu hỏi là: **Claude AI assistant**.",5,0,Claude.
+18,aggregation,Liệt kê tất cả công ty đầu tư vào Anthropic và số tiền đầu tư?,"Các công ty đầu tư vào Anthropic và số tiền đầu tư là:
+
+1. Amazon: 4 tỷ đô la
+2. Google: 300 triệu đô la",5,"Để trả lời câu hỏi về các công ty đã đầu tư vào Anthropic và số tiền đầu tư, chúng ta sẽ xem xét các graph triples liên quan đến Anthropic và các công ty đầu tư vào nó.
+
+1. **Xác định các công ty đầu tư vào Anthropic:**
+   - Từ graph triples, chúng ta thấy:
+     - (Google) --[INVESTED_IN]--> (Anthropic)
+     - (Amazon) --[INVESTED_IN]--> (Anthropic)
+
+   Vậy, hai công ty đã đầu tư vào Anthropic là Google và Amazon.
+
+2. **Xác định số tiền đầu tư:**
+   - Từ graph triples, chúng ta có thông tin về số tiền đầu tư của Amazon:
+     - (Amazon) --[INVESTED_IN]--> (4 tỷ đô la)
+   - Tuy nhiên, không có thông tin cụ thể về số tiền đầu tư của Google trong các graph triples.
+
+3. **Kết luận:**
+   - Các công ty đầu tư vào Anthropic và số tiền đầu tư là:
+     - **Amazon**: 4 tỷ đô la
+     - **Google**: Không có thông tin về số tiền đầu tư.
+
+Tóm lại, danh sách các công ty đầu tư vào Anthropic và số tiền đầu tư là:
+- **Amazon**: 4 tỷ đô la
+- **Google**: Không có thông tin.",3,-2,Amazon 4 tỷ; Google 300 triệu.
+19,single-hop,Sam Altman từng làm việc ở đâu trước khi là CEO của OpenAI?,Sam Altman từng là Chủ tịch Y Combinator từ 2014-2019 trước khi trở thành CEO của OpenAI.,5,"Để trả lời câu hỏi ""Sam Altman từng làm việc ở đâu trước khi là CEO của OpenAI?"", chúng ta sẽ xem xét các thông tin có trong graph triples.
+
+1. **Xác định vị trí của Sam Altman**: 
+   - Trong graph triples, có một mối quan hệ: 
+     - (Sam Altman) --[CEO_OF]--> (OpenAI)
+   - Điều này cho thấy Sam Altman là CEO của OpenAI.
+
+2. **Tìm kiếm thông tin về nơi làm việc trước đó**:
+   - Có một mối quan hệ khác trong graph triples:
+     - (Sam Altman) --[WORKS_AT]--> (Y Combinator)
+   - Điều này cho thấy Sam Altman đã làm việc tại Y Combinator.
+
+3. **Kết luận**:
+   - Dựa vào thông tin trên, chúng ta có thể kết luận rằng Sam Altman từng làm việc tại Y Combinator trước khi trở thành CEO của OpenAI.
+
+**Trả lời**: Sam Altman từng làm việc tại Y Combinator trước khi là CEO của OpenAI.",5,0,Y Combinator (Chủ tịch 2014-2019).
+20,multi-hop,Người sáng lập OpenAI nào đã rời đi và thành lập công ty AI riêng?,Elon Musk là người sáng lập OpenAI đã rời đi và thành lập công ty AI riêng mang tên xAI.,5,"Để trả lời câu hỏi ""Người sáng lập OpenAI nào đã rời đi và thành lập công ty AI riêng?"", chúng ta sẽ phân tích các thông tin từ graph triples.
+
+1. **Xác định người sáng lập OpenAI**: 
+   - Theo graph triples, OpenAI được thành lập bởi các cá nhân sau: 
+     - Sam Altman
+     - Greg Brockman
+     - Ilya Sutskever
+     - Wojciech Zaremba
+     - John Schulman
+     - Elon Musk
+
+2. **Tìm kiếm thông tin về việc rời đi và thành lập công ty AI riêng**:
+   - Trong graph triples, có một thông tin liên quan đến Elon Musk: 
+     - (Elon Musk) --[FOUNDED_BY]--> (xAI)
+   - Điều này cho thấy Elon Musk đã thành lập một công ty AI riêng có tên là xAI.
+
+3. **Kết luận**:
+   - Dựa vào thông tin trên, người sáng lập OpenAI đã rời đi và thành lập công ty AI riêng là **Elon Musk**.
+
+Vậy câu trả lời là: **Elon Musk**.",5,0,Elon Musk (xAI); Dario & Daniela Amodei (Anthropic).

@@ -1,0 +1,2509 @@
+[
+  {
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Sam Altman",
+        "type": "PERSON"
+      },
+      {
+        "name": "Greg Brockman",
+        "type": "PERSON"
+      },
+      {
+        "name": "Ilya Sutskever",
+        "type": "PERSON"
+      },
+      {
+        "name": "Wojciech Zaremba",
+        "type": "PERSON"
+      },
+      {
+        "name": "John Schulman",
+        "type": "PERSON"
+      },
+      {
+        "name": "Elon Musk",
+        "type": "PERSON"
+      },
+      {
+        "name": "San Francisco",
+        "type": "LOCATION"
+      },
+      {
+        "name": "California",
+        "type": "LOCATION"
+      },
+      {
+        "name": "GPT-4",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "DALL-E 3",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Whisper",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Codex",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "ChatGPT",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Microsoft",
+        "type": "COMPANY"
+      },
+      {
+        "name": "13 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "Azure",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Office 365",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "GitHub Copilot",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "tháng 11/2022",
+        "type": "YEAR"
+      },
+      {
+        "name": "100 triệu người dùng",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "2 tháng",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "Sam Altman"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "Greg Brockman"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "Ilya Sutskever"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "Wojciech Zaremba"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "John Schulman"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_BY",
+        "object": "Elon Musk"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_IN",
+        "object": "2015"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "San Francisco"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "California"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "GPT-4"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "DALL-E 3"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "Whisper"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "Codex"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "ChatGPT"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "INVESTED_IN",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "INVESTED_IN",
+        "object": "13 tỷ đô la"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "USES",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "LAUNCHED",
+        "object": "ChatGPT"
+      },
+      {
+        "subject": "ChatGPT",
+        "predicate": "LAUNCHED_IN",
+        "object": "tháng 11/2022"
+      },
+      {
+        "subject": "ChatGPT",
+        "predicate": "REACHED",
+        "object": "100 triệu người dùng"
+      },
+      {
+        "subject": "100 triệu người dùng",
+        "predicate": "IN",
+        "object": "2 tháng"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "PARTNERED_WITH",
+        "object": "OpenAI"
+      }
+    ],
+    "doc_id": "doc01"
+  },
+  {
+    "entities": [
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Larry Page",
+        "type": "PERSON"
+      },
+      {
+        "name": "Sergey Brin",
+        "type": "PERSON"
+      },
+      {
+        "name": "Đại học Stanford",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "Alphabet Inc.",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Sundar Pichai",
+        "type": "PERSON"
+      },
+      {
+        "name": "TensorFlow",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Google Brain",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Search",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Gmail",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "YouTube",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Android",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "DeepMind",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Anthropic",
+        "type": "COMPANY"
+      },
+      {
+        "name": "2014",
+        "type": "YEAR"
+      },
+      {
+        "name": "2015",
+        "type": "YEAR"
+      },
+      {
+        "name": "1998",
+        "type": "YEAR"
+      },
+      {
+        "name": "500 triệu đô la",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "300 triệu đô la",
+        "type": "PRODUCT"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Google",
+        "predicate": "FOUNDED_BY",
+        "object": "Larry Page"
+      },
+      {
+        "subject": "Google",
+        "predicate": "FOUNDED_BY",
+        "object": "Sergey Brin"
+      },
+      {
+        "subject": "Google",
+        "predicate": "FOUNDED_IN",
+        "object": "1998"
+      },
+      {
+        "subject": "Google",
+        "predicate": "PART_OF",
+        "object": "Alphabet Inc."
+      },
+      {
+        "subject": "Alphabet Inc.",
+        "predicate": "FOUNDED_IN",
+        "object": "2015"
+      },
+      {
+        "subject": "Sundar Pichai",
+        "predicate": "CEO_OF",
+        "object": "Google"
+      },
+      {
+        "subject": "Sundar Pichai",
+        "predicate": "CEO_OF",
+        "object": "Alphabet Inc."
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "TensorFlow"
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "Google Brain"
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "Search"
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "Gmail"
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "YouTube"
+      },
+      {
+        "subject": "Google",
+        "predicate": "DEVELOPED_BY",
+        "object": "Android"
+      },
+      {
+        "subject": "Google",
+        "predicate": "ACQUIRED_BY",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "Google",
+        "predicate": "INVESTED_IN",
+        "object": "Anthropic"
+      },
+      {
+        "subject": "Google",
+        "predicate": "ACQUIRED_BY",
+        "object": "2014"
+      },
+      {
+        "subject": "Google",
+        "predicate": "INVESTED_IN",
+        "object": "300 triệu đô la"
+      }
+    ],
+    "doc_id": "doc02"
+  },
+  {
+    "entities": [
+      {
+        "name": "Microsoft",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Bill Gates",
+        "type": "PERSON"
+      },
+      {
+        "name": "Paul Allen",
+        "type": "PERSON"
+      },
+      {
+        "name": "Albuquerque",
+        "type": "LOCATION"
+      },
+      {
+        "name": "New Mexico",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Satya Nadella",
+        "type": "PERSON"
+      },
+      {
+        "name": "Azure",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Windows",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Office 365",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Teams",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Xbox",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "GitHub",
+        "type": "COMPANY"
+      },
+      {
+        "name": "LinkedIn",
+        "type": "COMPANY"
+      },
+      {
+        "name": "OpenAI",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "2014",
+        "type": "YEAR"
+      },
+      {
+        "name": "2018",
+        "type": "YEAR"
+      },
+      {
+        "name": "2016",
+        "type": "YEAR"
+      },
+      {
+        "name": "7.5 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "26.2 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "13 tỷ đô la",
+        "type": "TECHNOLOGY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Microsoft",
+        "predicate": "FOUNDED_BY",
+        "object": "Bill Gates"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "FOUNDED_BY",
+        "object": "Paul Allen"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "FOUNDED_IN",
+        "object": "1975"
+      },
+      {
+        "subject": "Satya Nadella",
+        "predicate": "CEO_OF",
+        "object": "Microsoft"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "DEVELOPED_BY",
+        "object": "Azure"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "DEVELOPED_BY",
+        "object": "Windows"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "DEVELOPED_BY",
+        "object": "Office 365"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "DEVELOPED_BY",
+        "object": "Teams"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "DEVELOPED_BY",
+        "object": "Xbox"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "ACQUIRED_BY",
+        "object": "GitHub"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "ACQUIRED_BY",
+        "object": "LinkedIn"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "INVESTED_IN",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "PART_OF",
+        "object": "Azure OpenAI Service"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "ACQUIRED_BY",
+        "object": "7.5 tỷ đô la"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "ACQUIRED_BY",
+        "object": "26.2 tỷ đô la"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "INVESTED_IN",
+        "object": "13 tỷ đô la"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "CEO_OF",
+        "object": "Satya Nadella"
+      }
+    ],
+    "doc_id": "doc03"
+  },
+  {
+    "entities": [
+      {
+        "name": "Meta Platforms",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Facebook",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Mark Zuckerberg",
+        "type": "PERSON"
+      },
+      {
+        "name": "Harvard University",
+        "type": "LOCATION"
+      },
+      {
+        "name": "LLaMA",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "LLaMA 2",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "PyTorch",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Horizon Worlds",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "React Native",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Instagram",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "WhatsApp",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Yann LeCun",
+        "type": "PERSON"
+      },
+      {
+        "name": "Turing Award",
+        "type": "AWARD"
+      },
+      {
+        "name": "2018",
+        "type": "YEAR"
+      },
+      {
+        "name": "October 2021",
+        "type": "YEAR"
+      },
+      {
+        "name": "1 tỷ đô la",
+        "type": "MONEY"
+      },
+      {
+        "name": "19 tỷ đô la",
+        "type": "MONEY"
+      },
+      {
+        "name": "2012",
+        "type": "YEAR"
+      },
+      {
+        "name": "2014",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Meta Platforms",
+        "predicate": "FOUNDED_BY",
+        "object": "Mark Zuckerberg"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "FOUNDED_IN",
+        "object": "2004"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "DEVELOPED_BY",
+        "object": "LLaMA"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "DEVELOPED_BY",
+        "object": "LLaMA 2"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "DEVELOPED_BY",
+        "object": "PyTorch"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "DEVELOPED_BY",
+        "object": "Horizon Worlds"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "DEVELOPED_BY",
+        "object": "React Native"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "ACQUIRED_BY",
+        "object": "Instagram"
+      },
+      {
+        "subject": "Instagram",
+        "predicate": "ACQUIRED_BY",
+        "object": "2012"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "ACQUIRED_BY",
+        "object": "WhatsApp"
+      },
+      {
+        "subject": "WhatsApp",
+        "predicate": "ACQUIRED_BY",
+        "object": "2014"
+      },
+      {
+        "subject": "Yann LeCun",
+        "predicate": "WORKS_AT",
+        "object": "Meta Platforms"
+      },
+      {
+        "subject": "Yann LeCun",
+        "predicate": "AWARDED",
+        "object": "Turing Award"
+      },
+      {
+        "subject": "Turing Award",
+        "predicate": "AWARDED_IN",
+        "object": "2018"
+      },
+      {
+        "subject": "Facebook",
+        "predicate": "RENAMED_TO",
+        "object": "Meta Platforms"
+      },
+      {
+        "subject": "Meta Platforms",
+        "predicate": "FOUNDED_IN",
+        "object": "October 2021"
+      }
+    ],
+    "doc_id": "doc04"
+  },
+  {
+    "entities": [
+      {
+        "name": "Amazon",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Jeff Bezos",
+        "type": "PERSON"
+      },
+      {
+        "name": "Seattle",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Washington",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Andy Jassy",
+        "type": "PERSON"
+      },
+      {
+        "name": "AWS",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Amazon Web Services",
+        "type": "COMPANY"
+      },
+      {
+        "name": "EC2",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "S3",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "SageMaker",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Lambda",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Bedrock",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Anthropic",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Claude",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Whole Foods",
+        "type": "COMPANY"
+      },
+      {
+        "name": "MGM",
+        "type": "COMPANY"
+      },
+      {
+        "name": "2021",
+        "type": "YEAR"
+      },
+      {
+        "name": "2006",
+        "type": "YEAR"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "2017",
+        "type": "YEAR"
+      },
+      {
+        "name": "2022",
+        "type": "YEAR"
+      },
+      {
+        "name": "4 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "13.7 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "8.5 tỷ đô la",
+        "type": "TECHNOLOGY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Amazon",
+        "predicate": "FOUNDED_BY",
+        "object": "Jeff Bezos"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "FOUNDED_IN",
+        "object": "1994"
+      },
+      {
+        "subject": "Andy Jassy",
+        "predicate": "CEO_OF",
+        "object": "Amazon"
+      },
+      {
+        "subject": "Amazon Web Services",
+        "predicate": "DEVELOPED_BY",
+        "object": "Amazon"
+      },
+      {
+        "subject": "Amazon Web Services",
+        "predicate": "FOUNDED_IN",
+        "object": "2006"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "INVESTED_IN",
+        "object": "Anthropic"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "ACQUIRED_BY",
+        "object": "Whole Foods"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "ACQUIRED_BY",
+        "object": "MGM"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "USES",
+        "object": "Claude"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "PART_OF",
+        "object": "Bedrock"
+      },
+      {
+        "subject": "Andy Jassy",
+        "predicate": "WORKS_AT",
+        "object": "AWS"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "Seattle"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "Washington"
+      },
+      {
+        "subject": "Andy Jassy",
+        "predicate": "CEO_OF",
+        "object": "AWS"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "INVESTED_IN",
+        "object": "4 tỷ đô la"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "ACQUIRED_BY",
+        "object": "13.7 tỷ đô la"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "ACQUIRED_BY",
+        "object": "8.5 tỷ đô la"
+      }
+    ],
+    "doc_id": "doc05"
+  },
+  {
+    "entities": [
+      {
+        "name": "Apple",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Steve Jobs",
+        "type": "PERSON"
+      },
+      {
+        "name": "Steve Wozniak",
+        "type": "PERSON"
+      },
+      {
+        "name": "Ronald Wayne",
+        "type": "PERSON"
+      },
+      {
+        "name": "Cupertino",
+        "type": "LOCATION"
+      },
+      {
+        "name": "California",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Tim Cook",
+        "type": "PERSON"
+      },
+      {
+        "name": "2011",
+        "type": "YEAR"
+      },
+      {
+        "name": "ung thư tuyến tụy",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "iPhone",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Mac",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "iPad",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Apple Watch",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "iOS",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "macOS",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "visionOS",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Apple Silicon M-series chip",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "ARM",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "3 nghìn tỷ đô la",
+        "type": "TECHNOLOGY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Apple",
+        "predicate": "FOUNDED_BY",
+        "object": "Steve Jobs"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "FOUNDED_BY",
+        "object": "Steve Wozniak"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "FOUNDED_BY",
+        "object": "Ronald Wayne"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "FOUNDED_IN",
+        "object": "1976"
+      },
+      {
+        "subject": "Tim Cook",
+        "predicate": "CEO_OF",
+        "object": "Apple"
+      },
+      {
+        "subject": "Steve Jobs",
+        "predicate": "DIED_OF",
+        "object": "ung thư tuyến tụy"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "iPhone"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "Mac"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "iPad"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "Apple Watch"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "iOS"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "macOS"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "DEVELOPED_BY",
+        "object": "visionOS"
+      },
+      {
+        "subject": "Apple Silicon M-series chip",
+        "predicate": "USES",
+        "object": "ARM"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "Cupertino"
+      },
+      {
+        "subject": "Cupertino",
+        "predicate": "PART_OF",
+        "object": "California"
+      },
+      {
+        "subject": "Apple",
+        "predicate": "MARKET_CAP",
+        "object": "3 nghìn tỷ đô la"
+      }
+    ],
+    "doc_id": "doc06"
+  },
+  {
+    "entities": [
+      {
+        "name": "DeepMind",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Demis Hassabis",
+        "type": "PERSON"
+      },
+      {
+        "name": "Shane Legg",
+        "type": "PERSON"
+      },
+      {
+        "name": "Mustafa Suleyman",
+        "type": "PERSON"
+      },
+      {
+        "name": "London",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "AlphaGo",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "AlphaFold",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "AlphaStar",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "WaveNet",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Gemini",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Science",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "Inflection AI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Reid Hoffman",
+        "type": "PERSON"
+      },
+      {
+        "name": "Microsoft",
+        "type": "COMPANY"
+      },
+      {
+        "name": "2020",
+        "type": "YEAR"
+      },
+      {
+        "name": "2022",
+        "type": "YEAR"
+      },
+      {
+        "name": "2010",
+        "type": "YEAR"
+      },
+      {
+        "name": "2014",
+        "type": "YEAR"
+      },
+      {
+        "name": "2024",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "DeepMind",
+        "predicate": "FOUNDED_BY",
+        "object": "Demis Hassabis"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "FOUNDED_BY",
+        "object": "Shane Legg"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "FOUNDED_BY",
+        "object": "Mustafa Suleyman"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "FOUNDED_IN",
+        "object": "2010"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "London"
+      },
+      {
+        "subject": "Google",
+        "predicate": "ACQUIRED_BY",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaGo"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaFold"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaStar"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "WaveNet"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "Gemini"
+      },
+      {
+        "subject": "AlphaFold",
+        "predicate": "USES",
+        "object": "protein folding"
+      },
+      {
+        "subject": "AlphaFold",
+        "predicate": "DEVELOPED_BY",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "AlphaFold",
+        "predicate": "ACQUIRED_BY",
+        "object": "Science"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "WORKS_AT",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "FOUNDED_BY",
+        "object": "Inflection AI"
+      },
+      {
+        "subject": "Reid Hoffman",
+        "predicate": "PARTNERED_WITH",
+        "object": "Mustafa Suleyman"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "WORKS_AT",
+        "object": "Microsoft"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "CEO_OF",
+        "object": "Mustafa Suleyman"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "WORKS_AT",
+        "object": "Microsoft AI"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "ACQUIRED_BY",
+        "object": "Google"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "LEFT",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "AlphaFold",
+        "predicate": "RECOGNIZED_BY",
+        "object": "Science"
+      },
+      {
+        "subject": "AlphaFold",
+        "predicate": "RECOGNIZED_AS",
+        "object": "đột phá của thập kỷ"
+      },
+      {
+        "subject": "Mustafa Suleyman",
+        "predicate": "LEFT",
+        "object": "2022"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "ACQUIRED_BY",
+        "object": "Google"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaFold"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaGo"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "AlphaStar"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "WaveNet"
+      },
+      {
+        "subject": "DeepMind",
+        "predicate": "DEVELOPED_BY",
+        "object": "Gemini"
+      }
+    ],
+    "doc_id": "doc07"
+  },
+  {
+    "entities": [
+      {
+        "name": "NVIDIA",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Jensen Huang",
+        "type": "PERSON"
+      },
+      {
+        "name": "Chris Malachowsky",
+        "type": "PERSON"
+      },
+      {
+        "name": "Curtis Priem",
+        "type": "PERSON"
+      },
+      {
+        "name": "Santa Clara",
+        "type": "LOCATION"
+      },
+      {
+        "name": "California",
+        "type": "LOCATION"
+      },
+      {
+        "name": "GPU A100",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "H100",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "RTX series",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "CUDA platform",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "NIM microservices",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Microsoft",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Azure",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "OpenAI",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "GPT-4",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Mellanox",
+        "type": "COMPANY"
+      },
+      {
+        "name": "2020",
+        "type": "YEAR"
+      },
+      {
+        "name": "6.9 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "2024",
+        "type": "YEAR"
+      },
+      {
+        "name": "3 nghìn tỷ đô la",
+        "type": "TECHNOLOGY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "NVIDIA",
+        "predicate": "FOUNDED_BY",
+        "object": "Jensen Huang"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "FOUNDED_BY",
+        "object": "Chris Malachowsky"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "FOUNDED_BY",
+        "object": "Curtis Priem"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "FOUNDED_IN",
+        "object": "1993"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "Santa Clara"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "California"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "DEVELOPED_BY",
+        "object": "GPU A100"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "DEVELOPED_BY",
+        "object": "H100"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "DEVELOPED_BY",
+        "object": "RTX series"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "DEVELOPED_BY",
+        "object": "CUDA platform"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "DEVELOPED_BY",
+        "object": "NIM microservices"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "PARTNERED_WITH",
+        "object": "Microsoft"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "USES",
+        "object": "H100 GPU"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "USES",
+        "object": "NVIDIA H100 GPU"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "USES",
+        "object": "GPT-4"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "ACQUIRED_BY",
+        "object": "Mellanox"
+      },
+      {
+        "subject": "Mellanox",
+        "predicate": "ACQUIRED_BY",
+        "object": "2020"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "INVESTED_IN",
+        "object": "6.9 tỷ đô la"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "COMPETES_WITH",
+        "object": "3 nghìn tỷ đô la"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "VOLUME",
+        "object": "3 nghìn tỷ đô la"
+      }
+    ],
+    "doc_id": "doc08"
+  },
+  {
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Dario Amodei",
+        "type": "PERSON"
+      },
+      {
+        "name": "Daniela Amodei",
+        "type": "PERSON"
+      },
+      {
+        "name": "Tom Brown",
+        "type": "PERSON"
+      },
+      {
+        "name": "Chris Olah",
+        "type": "PERSON"
+      },
+      {
+        "name": "OpenAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Claude AI assistant",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Claude 3 Opus",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Sonnet",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Haiku",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Constitutional AI technique",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "Amazon",
+        "type": "COMPANY"
+      },
+      {
+        "name": "4 tỷ đô la",
+        "type": "YEAR"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "300 triệu đô la",
+        "type": "YEAR"
+      },
+      {
+        "name": "18 tỷ đô la",
+        "type": "YEAR"
+      },
+      {
+        "name": "2024",
+        "type": "YEAR"
+      },
+      {
+        "name": "San Francisco",
+        "type": "LOCATION"
+      },
+      {
+        "name": "AI",
+        "type": "TECHNOLOGY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Anthropic",
+        "predicate": "FOUNDED_BY",
+        "object": "Dario Amodei"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "FOUNDED_BY",
+        "object": "Daniela Amodei"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "FOUNDED_BY",
+        "object": "Tom Brown"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "FOUNDED_BY",
+        "object": "Chris Olah"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "FOUNDED_IN",
+        "object": "2021"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "DEVELOPED_BY",
+        "object": "Claude AI assistant"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "DEVELOPED_BY",
+        "object": "Claude 3 Opus"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "DEVELOPED_BY",
+        "object": "Sonnet"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "DEVELOPED_BY",
+        "object": "Haiku"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "DEVELOPED_BY",
+        "object": "Constitutional AI technique"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "INVESTED_IN",
+        "object": "Anthropic"
+      },
+      {
+        "subject": "Google",
+        "predicate": "INVESTED_IN",
+        "object": "Anthropic"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "San Francisco"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "VALUED_AT",
+        "object": "18 tỷ đô la"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "VALUED_AT",
+        "object": "2024"
+      },
+      {
+        "subject": "Amazon",
+        "predicate": "INVESTED_IN",
+        "object": "4 tỷ đô la"
+      },
+      {
+        "subject": "Google",
+        "predicate": "INVESTED_IN",
+        "object": "300 triệu đô la"
+      }
+    ],
+    "doc_id": "doc09"
+  },
+  {
+    "entities": [
+      {
+        "name": "Hugging Face",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Clément Delangue",
+        "type": "PERSON"
+      },
+      {
+        "name": "Julien Chaumond",
+        "type": "PERSON"
+      },
+      {
+        "name": "Thomas Wolf",
+        "type": "PERSON"
+      },
+      {
+        "name": "New York",
+        "type": "LOCATION"
+      },
+      {
+        "name": "Transformers library",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Diffusers",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "PEFT",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Datasets",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Model Hub",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Salesforce",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "NVIDIA",
+        "type": "COMPANY"
+      },
+      {
+        "name": "AWS",
+        "type": "COMPANY"
+      },
+      {
+        "name": "SageMaker",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "500,000 models",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "150,000 datasets",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "4.5 tỷ đô la",
+        "type": "YEAR"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "Hugging Face",
+        "type": "COMPANY"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Hugging Face",
+        "predicate": "FOUNDED_BY",
+        "object": "Clément Delangue"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "FOUNDED_BY",
+        "object": "Julien Chaumond"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "FOUNDED_BY",
+        "object": "Thomas Wolf"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "FOUNDED_IN",
+        "object": "2016"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "HEADQUARTERED_IN",
+        "object": "New York"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "DEVELOPED_BY",
+        "object": "Transformers library"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "DEVELOPED_BY",
+        "object": "Diffusers"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "DEVELOPED_BY",
+        "object": "PEFT"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "DEVELOPED_BY",
+        "object": "Datasets"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "DEVELOPED_BY",
+        "object": "Model Hub"
+      },
+      {
+        "subject": "Salesforce",
+        "predicate": "INVESTED_IN",
+        "object": "Hugging Face"
+      },
+      {
+        "subject": "Google",
+        "predicate": "INVESTED_IN",
+        "object": "Hugging Face"
+      },
+      {
+        "subject": "NVIDIA",
+        "predicate": "INVESTED_IN",
+        "object": "Hugging Face"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "PARTNERED_WITH",
+        "object": "AWS"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "USES",
+        "object": "SageMaker"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "HAS",
+        "object": "500,000 models"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "HAS",
+        "object": "150,000 datasets"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "VALUED_AT",
+        "object": "4.5 tỷ đô la"
+      },
+      {
+        "subject": "Hugging Face",
+        "predicate": "VALUED_IN",
+        "object": "2023"
+      }
+    ],
+    "doc_id": "doc10"
+  },
+  {
+    "entities": [
+      {
+        "name": "Sam Altman",
+        "type": "PERSON"
+      },
+      {
+        "name": "OpenAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Y Combinator",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Stripe",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Reddit",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Airbnb",
+        "type": "COMPANY"
+      },
+      {
+        "name": "SoftBank",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Oracle",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Stargate",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "2019",
+        "type": "YEAR"
+      },
+      {
+        "name": "2014",
+        "type": "YEAR"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "11/2023",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Sam Altman",
+        "predicate": "CEO_OF",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "WORKS_AT",
+        "object": "Y Combinator"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "INVESTED_IN",
+        "object": "Stripe"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "INVESTED_IN",
+        "object": "Reddit"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "INVESTED_IN",
+        "object": "Airbnb"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "FIRED_BY",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "SUPPORTED",
+        "object": "Sam Altman"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "SUPPORTED",
+        "object": "Sam Altman"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "REAPPOINTED",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "DEVELOPED_BY",
+        "object": "Stargate"
+      },
+      {
+        "subject": "Stargate",
+        "predicate": "PARTNERED_WITH",
+        "object": "SoftBank"
+      },
+      {
+        "subject": "Stargate",
+        "predicate": "PARTNERED_WITH",
+        "object": "Oracle"
+      },
+      {
+        "subject": "Y Combinator",
+        "predicate": "FOUNDED_IN",
+        "object": "2014"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_IN",
+        "object": "2019"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "CEO_OF",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Sam Altman",
+        "predicate": "WORKS_AT",
+        "object": "Y Combinator"
+      }
+    ],
+    "doc_id": "doc11"
+  },
+  {
+    "entities": [
+      {
+        "name": "Elon Musk",
+        "type": "PERSON"
+      },
+      {
+        "name": "OpenAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Sam Altman",
+        "type": "PERSON"
+      },
+      {
+        "name": "xAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Grok AI assistant",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "X",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Twitter",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Tesla",
+        "type": "COMPANY"
+      },
+      {
+        "name": "SpaceX",
+        "type": "COMPANY"
+      },
+      {
+        "name": "2015",
+        "type": "YEAR"
+      },
+      {
+        "name": "2018",
+        "type": "YEAR"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "2022",
+        "type": "YEAR"
+      },
+      {
+        "name": "44 tỷ đô la",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "2002",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Elon Musk",
+        "predicate": "FOUNDED_BY",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_IN",
+        "object": "2015"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "PART_OF",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "ACQUIRED_BY",
+        "object": "Twitter"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "FOUNDED_BY",
+        "object": "xAI"
+      },
+      {
+        "subject": "xAI",
+        "predicate": "DEVELOPED_BY",
+        "object": "Grok AI assistant"
+      },
+      {
+        "subject": "Grok AI assistant",
+        "predicate": "USES",
+        "object": "X"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "ACQUIRED_BY",
+        "object": "Twitter"
+      },
+      {
+        "subject": "Twitter",
+        "predicate": "RENAMED_TO",
+        "object": "X"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "CEO_OF",
+        "object": "Tesla"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "CEO_OF",
+        "object": "SpaceX"
+      },
+      {
+        "subject": "SpaceX",
+        "predicate": "FOUNDED_IN",
+        "object": "2002"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "ACQUIRED_BY",
+        "object": "Twitter"
+      },
+      {
+        "subject": "Twitter",
+        "predicate": "ACQUIRED_BY",
+        "object": "44 tỷ đô la"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "PART_OF",
+        "object": "SpaceX"
+      },
+      {
+        "subject": "Elon Musk",
+        "predicate": "PART_OF",
+        "object": "Tesla"
+      }
+    ],
+    "doc_id": "doc12"
+  },
+  {
+    "entities": [
+      {
+        "name": "PyTorch",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Meta",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Facebook",
+        "type": "COMPANY"
+      },
+      {
+        "name": "OpenAI",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "GPT-4",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Anthropic",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "Claude",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "PyTorch Foundation",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "Linux Foundation",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "TensorFlow",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Google Brain team",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "JAX",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "DeepMind",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "Google Research",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "2016",
+        "type": "YEAR"
+      },
+      {
+        "name": "2015",
+        "type": "YEAR"
+      },
+      {
+        "name": "2022",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "PyTorch",
+        "predicate": "DEVELOPED_BY",
+        "object": "Meta"
+      },
+      {
+        "subject": "PyTorch",
+        "predicate": "DEVELOPED_BY",
+        "object": "Facebook"
+      },
+      {
+        "subject": "PyTorch",
+        "predicate": "USES",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "USES",
+        "object": "GPT-4"
+      },
+      {
+        "subject": "PyTorch",
+        "predicate": "USES",
+        "object": "Anthropic"
+      },
+      {
+        "subject": "Anthropic",
+        "predicate": "USES",
+        "object": "Claude"
+      },
+      {
+        "subject": "PyTorch Foundation",
+        "predicate": "PART_OF",
+        "object": "Linux Foundation"
+      },
+      {
+        "subject": "TensorFlow",
+        "predicate": "DEVELOPED_BY",
+        "object": "Google"
+      },
+      {
+        "subject": "TensorFlow",
+        "predicate": "DEVELOPED_BY",
+        "object": "Google Brain team"
+      },
+      {
+        "subject": "JAX",
+        "predicate": "DEVELOPED_BY",
+        "object": "Google"
+      },
+      {
+        "subject": "JAX",
+        "predicate": "USES",
+        "object": "DeepMind"
+      },
+      {
+        "subject": "JAX",
+        "predicate": "USES",
+        "object": "Google Research"
+      },
+      {
+        "subject": "TensorFlow",
+        "predicate": "COMPETES_WITH",
+        "object": "PyTorch"
+      }
+    ],
+    "doc_id": "doc13"
+  },
+  {
+    "entities": [
+      {
+        "name": "GitHub Copilot",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Microsoft",
+        "type": "COMPANY"
+      },
+      {
+        "name": "OpenAI",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Codex",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "GPT-4",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "GitHub",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Amazon CodeWhisperer",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Amazon Q Developer",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Gemini Code Assist",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "2018",
+        "type": "YEAR"
+      },
+      {
+        "name": "2021",
+        "type": "YEAR"
+      },
+      {
+        "name": "100 triệu developer",
+        "type": "ORGANIZATION"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "GitHub Copilot",
+        "predicate": "DEVELOPED_BY",
+        "object": "Microsoft"
+      },
+      {
+        "subject": "GitHub Copilot",
+        "predicate": "DEVELOPED_BY",
+        "object": "OpenAI"
+      },
+      {
+        "subject": "GitHub Copilot",
+        "predicate": "USES",
+        "object": "Codex"
+      },
+      {
+        "subject": "Codex",
+        "predicate": "BASED_ON",
+        "object": "GPT-4"
+      },
+      {
+        "subject": "GitHub",
+        "predicate": "ACQUIRED_BY",
+        "object": "Microsoft"
+      },
+      {
+        "subject": "GitHub Copilot",
+        "predicate": "COMPETES_WITH",
+        "object": "Amazon CodeWhisperer"
+      },
+      {
+        "subject": "Amazon CodeWhisperer",
+        "predicate": "RENAMED_TO",
+        "object": "Amazon Q Developer"
+      },
+      {
+        "subject": "GitHub Copilot",
+        "predicate": "COMPETES_WITH",
+        "object": "Gemini Code Assist"
+      },
+      {
+        "subject": "Microsoft",
+        "predicate": "FOUNDED_IN",
+        "object": "1975"
+      },
+      {
+        "subject": "OpenAI",
+        "predicate": "FOUNDED_IN",
+        "object": "2015"
+      },
+      {
+        "subject": "GitHub",
+        "predicate": "FOUNDED_IN",
+        "object": "2008"
+      }
+    ],
+    "doc_id": "doc14"
+  },
+  {
+    "entities": [
+      {
+        "name": "Gemini",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google DeepMind",
+        "type": "ORGANIZATION"
+      },
+      {
+        "name": "MMLU",
+        "type": "TECHNOLOGY"
+      },
+      {
+        "name": "GPT-4",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google",
+        "type": "COMPANY"
+      },
+      {
+        "name": "Google Search",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google Workspace",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Android",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Google Cloud",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Demis Hassabis",
+        "type": "PERSON"
+      },
+      {
+        "name": "Ultra",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Pro",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "Nano",
+        "type": "PRODUCT"
+      },
+      {
+        "name": "2023",
+        "type": "YEAR"
+      },
+      {
+        "name": "12/2023",
+        "type": "YEAR"
+      }
+    ],
+    "relations": [
+      {
+        "subject": "Gemini",
+        "predicate": "DEVELOPED_BY",
+        "object": "Google DeepMind"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "PART_OF",
+        "object": "Google"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "USES",
+        "object": "Google Search"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "USES",
+        "object": "Google Workspace"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "USES",
+        "object": "Android"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "USES",
+        "object": "Google Cloud"
+      },
+      {
+        "subject": "Gemini",
+        "predicate": "FOUNDED_IN",
+        "object": "2023"
+      },
+      {
+        "subject": "Gemini Ultra",
+        "predicate": "COMPETES_WITH",
+        "object": "GPT-4"
+      },
+      {
+        "subject": "Demis Hassabis",
+        "predicate": "CEO_OF",
+        "object": "Google DeepMind"
+      }
+    ],
+    "doc_id": "doc15"
+  }
+]
